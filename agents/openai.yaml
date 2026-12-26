@@ -1,0 +1,3 @@
+interface:
+  display_name: "GSTR-2B and ITC Reconciliation"
+  short_description: "Reconcile ITC registers with GSTR-2B"
